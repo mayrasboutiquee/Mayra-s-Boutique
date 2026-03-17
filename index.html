@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mayra's Boutique & Fajas | Dresses, Lashes, Contacts & Fajas</title>
+    <meta name="description" content="Mayra's Boutique & Fajas in Glendale, AZ. Shop stunning dresses, lashes, colored contacts, and fajas. Visit us or order online with shipping.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-text">Mayra's <span class="script-accent">Boutique</span></div>
+            <div class="preloader-bar"><div class="preloader-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Mayra's <span class="logo-accent script-accent">Boutique & Fajas</span></a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#dresses">Dresses</a></li>
+                <li><a href="#lashes">Lashes & Contacts</a></li>
+                <li><a href="#fajas">Fajas</a></li>
+                <li><a href="#order" class="nav-cta">Order Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Slideshow -->
+    <section class="hero" id="home">
+        <div class="hero-slideshow">
+            <div class="hero-slide active" style="background-image: url('images/dress-gold-ruched.jpeg')"></div>
+            <div class="hero-slide" style="background-image: url('images/dress-rose-ruched.jpeg')"></div>
+            <div class="hero-slide" style="background-image: url('images/dress-black-sheer.jpeg')"></div>
+            <div class="hero-slide" style="background-image: url('images/dress-blue-gown.jpeg')"></div>
+            <div class="hero-slide" style="background-image: url('images/dress-gold-cutout.jpeg')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">Glendale, Arizona</div>
+            <h1 class="hero-title">
+                <span class="hero-title-line hero-brand">Mayra's</span>
+                <span class="hero-title-script script-accent">Boutique & Fajas</span>
+            </h1>
+            <p class="hero-subtitle">Elegance. Confidence. Style.</p>
+            <p class="hero-description">Your destination for stunning dresses, glamorous lashes, colored contacts, and body-shaping fajas.</p>
+            <div class="hero-buttons">
+                <a href="#order" class="btn btn-primary btn-glow">
+                    <i class="fas fa-shopping-bag"></i> Shop Now
+                </a>
+                <a href="#dresses" class="btn btn-outline">
+                    <i class="fas fa-eye"></i> View Collection
+                </a>
+            </div>
+            <div class="hero-features">
+                <div class="hero-feature">
+                    <i class="fas fa-truck"></i>
+                    <span>Nationwide Shipping</span>
+                </div>
+                <div class="hero-feature">
+                    <i class="fas fa-store"></i>
+                    <span>In-Store Pickup</span>
+                </div>
+                <div class="hero-feature">
+                    <i class="fas fa-heart"></i>
+                    <span>Handpicked Styles</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Story</span>
+                <h2 class="section-title">Welcome to <span class="gold brand-serif">Mayra's</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-lead">At Mayra's <span class="script-accent">Boutique & Fajas</span>, we believe every woman deserves to feel beautiful and confident.</p>
+                    <p>Located in the heart of Glendale, Arizona, we offer a curated collection of gorgeous dresses for every occasion, premium lashes, vibrant colored contacts, and high-quality fajas that sculpt and support.</p>
+                    <p>Whether you're preparing for a special event, enhancing your everyday look, or investing in your confidence, Mayra's has everything you need.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">100+</span>
+                            <span class="stat-label">Dress Styles</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Lash Styles</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">20+</span>
+                            <span class="stat-label">Contact Colors</span>
+                        </div>
+                    </div>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>6601 W. Bethany Home Rd, Glendale, AZ 85301</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:4806692921">480-669-2921</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="images/dress-rose-ruched.jpeg" alt="Beautiful dress on display at Mayra's Boutique" class="about-img">
+                    </div>
+                    <div class="about-image-accent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dresses Section -->
+    <section class="section section-dark" id="dresses">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Collection</span>
+                <h2 class="section-title">Stunning <span class="gold">Dresses</span></h2>
+                <div class="section-line"></div>
+                <p class="section-description">From sparkling evening gowns to elegant cocktail dresses, find the perfect look for any occasion.</p>
+            </div>
+            <div class="product-grid three-col">
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-image">
+                        <img src="images/dress-gold-ruched.jpeg" alt="Gold Ruched Off-Shoulder Gown" class="product-img">
+                        <div class="product-badge">Popular</div>
+                        <div class="product-overlay">
+                            <a href="#order" class="btn btn-small">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Gold Ruched Gown</h3>
+                        <p>Elegant off-shoulder ruched gown in champagne gold</p>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-image">
+                        <img src="images/dress-rose-ruched.jpeg" alt="Dusty Rose Ruched Off-Shoulder Gown" class="product-img">
+                        <div class="product-badge">New</div>
+                        <div class="product-overlay">
+                            <a href="#order" class="btn btn-small">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Rose Ruched Gown</h3>
+                        <p>Stunning dusty rose off-shoulder gown with ruched detail</p>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-image">
+                        <img src="images/dress-black-sheer.jpeg" alt="Black Sheer Evening Dress" class="product-img">
+                        <div class="product-overlay">
+                            <a href="#order" class="btn btn-small">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Black Sheer Evening Dress</h3>
+                        <p>Dramatic black gown with sheer flowing skirt</p>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-image">
+                        <img src="images/dress-lavender.jpeg" alt="Lavender Ruched Dress" class="product-img">
+                        <div class="product-overlay">
+                            <a href="#order" class="btn btn-small">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Lavender Ruched Dress</h3>
+                        <p>Soft lavender ruched dress perfect for any occasion</p>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-image">
+                        <img src="images/dress-blue-gown.jpeg" alt="Royal Blue Off-Shoulder Gown" class="product-img">
+                        <div class="product-badge">Trending</div>
+                        <div class="product-overlay">
+                            <a href="#order" class="btn btn-small">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Royal Blue Gown</h3>
+                        <p>Bold royal blue off-shoulder gown that commands attention</p>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-image">
+                        <img src="images/dress-gold-cutout.jpeg" alt="Gold Cutout Dress" class="product-img">
+                        <div class="product-overlay">
+                            <a href="#order" class="btn btn-small">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Gold Cutout Dress</h3>
+                        <p>Striking gold dress with elegant cutout design</p>
+                    </div>
+                </div>
+                <!-- Placeholder slots for more dresses -->
+                <div class="product-card placeholder-card" data-aos="fade-up">
+                    <div class="product-image">
+                        <div class="placeholder-img dress-placeholder">
+                            <i class="fas fa-camera"></i>
+                            <span>Coming Soon</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>More Styles Coming</h3>
+                        <p>New arrivals added regularly - check back soon!</p>
+                    </div>
+                </div>
+                <div class="product-card placeholder-card" data-aos="fade-up">
+                    <div class="product-image">
+                        <div class="placeholder-img dress-placeholder">
+                            <i class="fas fa-camera"></i>
+                            <span>Coming Soon</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>More Styles Coming</h3>
+                        <p>New arrivals added regularly - check back soon!</p>
+                    </div>
+                </div>
+                <div class="product-card placeholder-card" data-aos="fade-up">
+                    <div class="product-image">
+                        <div class="placeholder-img dress-placeholder">
+                            <i class="fas fa-camera"></i>
+                            <span>Coming Soon</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>More Styles Coming</h3>
+                        <p>New arrivals added regularly - check back soon!</p>
+                    </div>
+                </div>
+            </div>
+            <div class="section-cta">
+                <p>Don't see what you're looking for? We have many more styles in store!</p>
+                <a href="tel:4806692921" class="btn btn-outline"><i class="fas fa-phone"></i> Call Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lashes & Contacts Section -->
+    <section class="section" id="lashes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Beauty Essentials</span>
+                <h2 class="section-title">Lashes & <span class="gold">Contacts</span></h2>
+                <div class="section-line"></div>
+                <p class="section-description">Elevate your look with our premium lash collections and stunning colored contacts.</p>
+            </div>
+            <div class="product-grid two-col">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Premium Lashes</h3>
+                    <p>From natural to dramatic, our lash collection has styles for every mood and occasion. Luxurious, lightweight, and reusable.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Natural & Dramatic styles</li>
+                        <li><i class="fas fa-check"></i> Lightweight & Comfortable</li>
+                        <li><i class="fas fa-check"></i> Reusable up to 25 wears</li>
+                        <li><i class="fas fa-check"></i> Mink & Faux Mink options</li>
+                    </ul>
+                    <a href="#order" class="btn btn-primary">Order Lashes</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Colored Contacts</h3>
+                    <p>Transform your look instantly with our vibrant colored contact lenses. Safe, comfortable, and available in stunning shades.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Multiple color options</li>
+                        <li><i class="fas fa-check"></i> Natural-looking blend</li>
+                        <li><i class="fas fa-check"></i> Comfortable all-day wear</li>
+                        <li><i class="fas fa-check"></i> Prescription & Non-Rx</li>
+                    </ul>
+                    <a href="#order" class="btn btn-primary">Order Contacts</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fajas Section -->
+    <section class="section section-dark" id="fajas">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Body Confidence</span>
+                <h2 class="section-title">Body-Shaping <span class="gold">Fajas</span></h2>
+                <div class="section-line"></div>
+                <p class="section-description">Sculpt your silhouette with our premium Colombian-style fajas. Comfort meets confidence.</p>
+            </div>
+            <div class="product-grid three-col">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-img faja-placeholder">
+                            <i class="fas fa-female"></i>
+                            <span>Full Body Faja</span>
+                        </div>
+                        <div class="product-overlay">
+                            <a href="#order" class="btn btn-small">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Full Body Faja</h3>
+                        <p>Complete body sculpting from bust to knee</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-img faja-placeholder">
+                            <i class="fas fa-compress-arrows-alt"></i>
+                            <span>Waist Trainer</span>
+                        </div>
+                        <div class="product-overlay">
+                            <a href="#order" class="btn btn-small">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Waist Trainer</h3>
+                        <p>Targeted waist compression for an hourglass figure</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-img faja-placeholder">
+                            <i class="fas fa-magic"></i>
+                            <span>Post-Surgery Faja</span>
+                        </div>
+                        <div class="product-overlay">
+                            <a href="#order" class="btn btn-small">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Post-Surgery Faja</h3>
+                        <p>Medical-grade support for recovery and healing</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial / CTA Banner -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Find Your <span class="gold">Perfect Look</span>?</h2>
+                <p>Visit us in store or order online. We ship nationwide!</p>
+                <div class="cta-buttons">
+                    <a href="#order" class="btn btn-primary btn-glow"><i class="fas fa-shopping-bag"></i> Order Online</a>
+                    <a href="tel:4806692921" class="btn btn-outline"><i class="fas fa-phone"></i> 480-669-2921</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section class="section" id="order">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Shop Online</span>
+                <h2 class="section-title">Place Your <span class="gold">Order</span></h2>
+                <div class="section-line"></div>
+                <p class="section-description">Fill out the form below to order. We offer shipping nationwide! We'll confirm your order and total via phone or text.</p>
+            </div>
+            <div class="order-form-container">
+                <form id="orderForm" action="https://api.web3forms.com/submit" method="POST" enctype="multipart/form-data">
+                    <input type="hidden" name="access_key" value="dd5f5590-1f08-4bfc-bae2-2df5733d2b7b">
+                    <input type="hidden" name="subject" value="New Order - Mayra's Boutique & Fajas">
+                    <input type="hidden" name="from_name" value="Mayra's Boutique & Fajas Website">
+                    <input type="checkbox" name="botcheck" class="hidden" style="display:none">
+
+                    <div class="form-section">
+                        <h3><i class="fas fa-user"></i> Your Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="First Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="Last Name" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="Email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone *</label>
+                                <input type="tel" id="phone" name="Phone" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3><i class="fas fa-truck"></i> Shipping or Pickup</h3>
+                        <div class="form-group">
+                            <label>Delivery Method *</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="Delivery Method" value="Shipping" required id="shipRadio">
+                                    <span class="radio-custom"></span>
+                                    Ship to Me
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="Delivery Method" value="In-Store Pickup" id="pickupRadio">
+                                    <span class="radio-custom"></span>
+                                    In-Store Pickup
+                                </label>
+                            </div>
+                        </div>
+                        <div id="shippingFields">
+                            <div class="form-group">
+                                <label for="address">Street Address *</label>
+                                <input type="text" id="address" name="Address">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="city">City *</label>
+                                    <input type="text" id="city" name="City">
+                                </div>
+                                <div class="form-group">
+                                    <label for="state">State *</label>
+                                    <input type="text" id="state" name="State">
+                                </div>
+                                <div class="form-group">
+                                    <label for="zip">Zip Code *</label>
+                                    <input type="text" id="zip" name="Zip Code">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3><i class="fas fa-shopping-bag"></i> Order Details</h3>
+                        <div class="form-group">
+                            <label for="category">Product Category *</label>
+                            <select id="category" name="Product Category" required>
+                                <option value="">Select a category...</option>
+                                <option value="Dresses">Dresses</option>
+                                <option value="Lashes">Lashes</option>
+                                <option value="Colored Contacts">Colored Contacts</option>
+                                <option value="Fajas">Fajas</option>
+                                <option value="Multiple Items">Multiple Items</option>
+                            </select>
+                        </div>
+                        <div class="form-group" id="sizeGroup" style="display:none">
+                            <label for="size">Size</label>
+                            <select id="size" name="Size">
+                                <option value="">Select size...</option>
+                                <option value="XS">XS</option>
+                                <option value="S">S</option>
+                                <option value="M">M</option>
+                                <option value="L">L</option>
+                                <option value="XL">XL</option>
+                                <option value="2XL">2XL</option>
+                                <option value="3XL">3XL</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="details">Describe what you'd like to order *</label>
+                            <textarea id="details" name="Order Details" rows="4" required placeholder="Please describe the item(s) you'd like, including color preferences, style, quantity, etc."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="referenceImage">Upload a reference photo (optional)</label>
+                            <div class="file-upload" id="fileUploadArea">
+                                <input type="file" id="referenceImage" name="attachment" accept="image/*" class="file-input">
+                                <div class="file-upload-content">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                    <span>Drag & drop or click to upload</span>
+                                    <small>JPG, PNG up to 5MB</small>
+                                </div>
+                                <div class="file-preview" id="filePreview" style="display:none">
+                                    <img id="previewImg" alt="Preview">
+                                    <button type="button" class="file-remove" id="fileRemove"><i class="fas fa-times"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-submit btn-glow">
+                        <i class="fas fa-paper-plane"></i> Submit Order
+                    </button>
+                </form>
+
+                <div id="formSuccess" class="form-success" style="display:none">
+                    <div class="success-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Order Submitted!</h3>
+                    <p>Thank you! We'll contact you shortly to confirm your order and provide pricing. For immediate assistance, call us at <a href="tel:4806692921">480-669-2921</a>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="map-overlay">
+            <div class="map-info">
+                <h3><i class="fas fa-map-marker-alt"></i> Find Us</h3>
+                <p>6601 W. Bethany Home Rd<br>Glendale, AZ 85301</p>
+                <a href="https://maps.google.com/?q=6601+W+Bethany+Home+Rd+Glendale+AZ+85301" target="_blank" rel="noopener" class="btn btn-small">Get Directions</a>
+            </div>
+        </div>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3326.5!2d-112.2!3d33.524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDMxJzI2LjQiTiAxMTLCsDEyJzAwLjAiVw!5e0!3m2!1sen!2sus!4v1" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" title="Mayra's Boutique Location"></iframe>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">Mayra's <span class="script-accent gold">Boutique & Fajas</span></h3>
+                    <p>Your one-stop shop for dresses, lashes, contacts, and fajas. Serving Glendale, AZ and shipping nationwide.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 6601 W. Bethany Home Rd<br>Glendale, AZ 85301</p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:4806692921">480-669-2921</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:mayrasboutiquee@gmail.com">mayrasboutiquee@gmail.com</a></p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#dresses">Dresses</a></li>
+                        <li><a href="#lashes">Lashes & Contacts</a></li>
+                        <li><a href="#fajas">Fajas</a></li>
+                        <li><a href="#order">Order Online</a></li>
+                    </ul>
+                </div>
+                <div class="footer-hours">
+                    <h4>Visit Us</h4>
+                    <p>Come see our full collection in store! Call ahead for hours and availability.</p>
+                    <a href="tel:4806692921" class="btn btn-small" style="margin-top:15px">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mayra's Boutique & Fajas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
